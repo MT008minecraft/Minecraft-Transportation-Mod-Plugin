@@ -1,0 +1,13 @@
+{
+  "itemGroup.transportationmodplugin": "Example Mod Tab",
+  "block.transportationmodplugin.example_block": "Example Block",
+  "item.transportationmodplugin.example_item": "Example Item",
+
+  "transportationmodplugin.configuration.title": "Transportation Mod & Plugin Configs",
+  "transportationmodplugin.configuration.section.transportationmodplugin.common.toml": "Transportation Mod & Plugin Configs",
+  "transportationmodplugin.configuration.section.transportationmodplugin.common.toml.title": "Transportation Mod & Plugin Configs",
+  "transportationmodplugin.configuration.items": "Item List",
+  "transportationmodplugin.configuration.logDirtBlock": "Log Dirt Block",
+  "transportationmodplugin.configuration.magicNumberIntroduction": "Magic Number Text",
+  "transportationmodplugin.configuration.magicNumber": "Magic Number"
+}
